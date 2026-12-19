@@ -143,6 +143,13 @@ h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-h
 .hero p{font-size:20px;max-width:34ch;margin:18px 0 28px;color:#e9e6dd}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
 .hero .btn-line{color:var(--white)}
+/* Year-end offer, live 12/18/26. offer.js hides every [data-offer] after 11:59 PM ET Dec 31, 2026 */
+.offer{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 22px;padding:10px 16px 10px 0;border-top:3px solid var(--gold);border-bottom:1px solid rgba(255,255,255,.18);max-width:40ch}
+.offer b{font:800 clamp(30px,3.4vw,44px)/.9 "Barlow Condensed",sans-serif;color:var(--gold);letter-spacing:-.01em}
+.offer span{font:600 18px/1.25 "Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.offer-note{background:var(--gold);color:var(--ink);font:700 17px/1.3 "Barlow Condensed",sans-serif;letter-spacing:.02em;padding:10px 14px;margin:0 0 16px;max-width:46ch}
+.offer-fine{font-size:13px;color:#a7a397;margin-top:8px}
+[data-offer][hidden]{display:none!important}
 
 /* sections */
 section{padding:72px 0}
@@ -332,6 +339,7 @@ footer a{display:inline-block;padding:13px 0;color:#a7a397}
   <div class="wrap">
     <h1>Steel truck beds, <span>built in Mulberry</span></h1>
     <p>From the people behind Bigfoot Trailers. Steel beds for Ford, Chevy, GMC and Ram.</p>
+    <div class="offer" data-offer><b>$200 off</b><span>Tracker or Legend with a $500 deposit<br />by Dec 31, 2026</span></div>
     <div class="row">
       <a class="btn btn-gold" href="#quote">Get a quote</a>
       <a class="btn btn-line" href="tel:+18132951151" data-phone>Call (813) 295-1151</a>
@@ -445,7 +453,9 @@ footer a{display:inline-block;padding:13px 0;color:#a7a397}
       <p class="kick" style="color:#c9c5ba">Get a quote</p>
       <h2>Tell us about your truck</h2>
       <p class="lead">Fill this in and someone from the shop will call you to talk it through and give you a number. Just want first word when the full specs are out? Send it and say so in the last box.</p>
+      <p class="offer-note" data-offer>Year-end offer: put $500 down on a Tracker or Legend bed by Dec 31 and take $200 off. Send this form or call and the shop will set it up.</p>
       <p class="call">Rather talk now? <a href="tel:+18132951151" data-phone>(813) 295-1151</a></p>
+      <p class="offer-fine" data-offer>$200 off one Tracker Series or Legend Series bed when a $500 deposit is placed by 11:59 PM Eastern, December 31, 2026.</p>
     </div>
     <div>
       <form id="qf" novalidate>
@@ -498,8 +508,9 @@ footer a{display:inline-block;padding:13px 0;color:#a7a397}
   </div>
 </footer>
 
-<script src="assets/simple/config.js"></script>
-<script src="assets/simple/first-bed.js"></script>
-<script src="assets/simple/page.js"></script>
+<script src="assets/simple/config.js?v=64be99b6"></script>
+<script src="assets/simple/first-bed.js?v=0ccdc7b6"></script>
+<script src="assets/simple/page.js?v=c835525f"></script>
+<script src="assets/simple/offer.js?v=72fa655b"></script>
 </body>
 </html>

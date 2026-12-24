@@ -2,515 +2,211 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<!-- Security policy (11/23/26). GitHub Pages cannot send security headers, so the policy lives here.
-     Scripts: this site's own files, nothing inline. Styles: this page + Google Fonts. Form posts and visit counts: the portal only.
-     The Meta Pixel and Google Analytics hosts are already allowed here so that turning either on is one value in
-     assets/simple/config.js. While that value is empty nothing is loaded from them (the build and check_publish.py prove it).
-     If you add any other script, font or form host, add it here or the browser will refuse it. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://connect.facebook.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://www.facebook.com https://*.google-analytics.com https://*.googletagmanager.com https://www.google.com https://*.g.doubleclick.net; connect-src 'self' https://portal.bigfoottruckbeds.com https://www.facebook.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://*.g.doubleclick.net; manifest-src 'self'; base-uri 'none'; form-action 'self'" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<!-- Security policy: this site's own files, the quote portal, and the Google and Meta hosts that assets/simple/config.js may switch on. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://connect.facebook.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com https://*.google-analytics.com https://*.googletagmanager.com https://www.google.com https://*.g.doubleclick.net; connect-src 'self' https://portal.bigfoottruckbeds.com https://www.facebook.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://*.g.doubleclick.net; manifest-src 'self'; base-uri 'none'; form-action 'self'" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>Steel Truck Beds and Flatbeds in Mulberry, FL | Bigfoot Truck Beds</title>
-<meta name="description" content="Steel truck beds and flatbeds built in Mulberry, Florida, near Lakeland and Tampa. Light-duty Tracker, heavier-duty Legend. Ford, Chevy, GMC, Ram. Get a quote." />
+<meta name="description" content="Steel flatbed truck beds built in Mulberry, Florida, near Lakeland and Tampa. Pick your Ford, Chevy, GMC or Ram, see a bed on it and get a quote." />
 <link rel="canonical" href="https://bigfoottruckbeds.com/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Bigfoot Truck Beds" />
 <meta property="og:url" content="https://bigfoottruckbeds.com/" />
-<meta property="og:title" content="Bigfoot Truck Beds, built in Mulberry, Florida" />
-<meta property="og:description" content="Bigfoot builds truck beds now: the light-duty Tracker Series and the heavier-duty Legend Series, with options on both, built in Mulberry, Florida. Tell us your truck and get a quote." />
+<meta property="og:title" content="Steel Truck Beds and Flatbeds in Mulberry, FL | Bigfoot Truck Beds" />
+<meta property="og:description" content="Steel flatbed truck beds built in Mulberry, Florida, near Lakeland and Tampa. Pick your Ford, Chevy, GMC or Ram, see a bed on it and get a quote." />
 <meta property="og:image" content="https://bigfoottruckbeds.com/assets/simple/share-bed.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="The first Bigfoot Tracker Series truck bed build, Mulberry, Florida" />
 <meta property="og:locale" content="en_US" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Bigfoot Truck Beds, built in Mulberry, Florida" />
-<meta name="twitter:description" content="Bigfoot builds truck beds now: the light-duty Tracker Series and the heavier-duty Legend Series, with options on both, built in Mulberry, Florida. Tell us your truck and get a quote." />
-<meta name="twitter:image" content="https://bigfoottruckbeds.com/assets/simple/share-bed.jpg" />
 <meta name="theme-color" content="#0b0c0d" />
 <link rel="icon" href="favicon.ico" sizes="48x48" />
 <link rel="icon" type="image/svg+xml" href="assets/img/mark.svg" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="manifest" href="site.webmanifest" />
-<link rel="preload" as="image" href="assets/simple/hero-bed.jpg" media="(min-width:641px)" fetchpriority="high" />
-<link rel="preload" as="image" href="assets/simple/hero-bed-phone.jpg" media="(max-width:640px)" fetchpriority="high" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
-<!-- Name, address, phone and hours match the Google listing (checked 11/23/26). No prices (Drew's rule). -->
+<link rel="preload" as="font" type="font/woff2" href="assets/tb/font/bc-ExtraBold.woff2" crossorigin />
+<style>@font-face{font-family:"BC";src:url(assets/tb/font/bc-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}@font-face{font-family:"BC";src:url(assets/tb/font/bc-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"BCf";src:local("Arial Narrow"),local("Helvetica Neue Condensed Bold"),local("Arial");size-adjust:82%;ascent-override:118%}:root{--ink:#0b0c0d;--ink2:#17191c;--line2:#2c3035;--paper:#f4f1ea;--white:#fff;--line:#d8d3c7;--mute:#5b574f;--soft:#c9c5ba;--gold:#edc108;--goldd:#d3aa00;--wrap:1160px;--gut:20px;--head:"BC","BCf",sans-serif;--body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body)}img{max-width:100%;height:auto;display:block}a{color:inherit}h1,h2,h3{font-family:var(--head);font-weight:800;line-height:.98;margin:0;text-transform:uppercase;text-wrap:balance}.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:3px;font:600 20px/1 var(--head);letter-spacing:.02em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;touch-action:manipulation}.gold{background:var(--gold);color:var(--ink)}.gold:hover{background:var(--goldd)}.lined{border-color:currentColor;background:transparent;color:inherit}.btn:active,.chip:active{transform:translateY(1px)}:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.paper :focus-visible,.plain :focus-visible{outline-color:#0b0c0d}.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--ink);padding:14px 18px;z-index:99}.skip:focus{left:0}.top{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;border-bottom:3px solid var(--gold)}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}.top .logo{display:flex;align-items:center;min-height:44px}.top .logo img{height:25px;width:auto}.top nav{display:flex;align-items:center;gap:22px;font-weight:600;font-size:16px}.top nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}.top nav a:not(.btn):hover{color:var(--gold)}.top .btn{min-height:44px;padding:0 16px;font-size:18px}.top .tw{display:none}.offer{background:var(--gold);color:var(--ink);font:600 18px/1.2 var(--head);text-align:center;padding:9px 16px}.offer b{font-weight:800}.offer .s{display:none}[data-offer][hidden]{display:none!important}.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 46%}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,12,13,.94) 0,rgba(11,12,13,.74) 36%,rgba(11,12,13,0) 66%)}.hero .wrap{position:relative;z-index:2;padding-top:64px;padding-bottom:64px;min-height:min(680px,calc(100vh - 110px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.hero h1{font-size:clamp(46px,5vw,76px);max-width:9.2em}.hero h1 span{color:var(--gold);display:block}.hero .sub{font-size:20px;max-width:32ch;margin:16px 0 26px;color:#ebe8df}.hero .from{font:800 30px/1 var(--head);color:var(--gold,#efc20e);margin:0 0 16px}.send .from{display:block;font:600 16px/1.2 var(--head);color:var(--gold,#efc20e);margin:3px 0 0}.pick{width:100%;max-width:520px}.pick p{font:600 22px/1.1 var(--head);margin:0 0 10px;color:#fff}.pick .row{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px}.pick .btn{padding:0 8px;min-height:60px;font-size:23px;font-weight:800}.hero .or{margin:16px 0 0;font-size:17px;color:var(--soft)}.hero .or a{color:#fff;font-weight:600;padding:10px 0;display:inline-block}section{padding:76px 0}h2{font-size:clamp(34px,4.6vw,56px)}.lead{font-size:19px;color:var(--mute);max-width:58ch;margin:14px 0 0}.ink{background:var(--ink);color:#fff}.ink .lead{color:var(--soft)}.white{background:#fff}.trucks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}.trucks a{display:block;text-decoration:none;background:#d6d0c4;position:relative}.trucks img{width:100%;aspect-ratio:4/3;object-fit:cover}.trucks span{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:14px 16px;font:600 20px/1.1 var(--head)}.trucks span::after{content:"";flex:none;width:9px;height:9px;border:solid var(--gold);border-width:3px 3px 0 0;transform:rotate(45deg)}.trucks a:hover span{background:#24272b}.after{margin:22px 0 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}.two article{background:var(--ink2);display:flex;flex-direction:column}.two .ph{position:relative}.two img{width:100%;aspect-ratio:4/3;object-fit:cover}.two .b{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1;align-items:flex-start}.two h3{font-size:36px}.duty{font:600 19px/1 var(--head);color:var(--gold);margin:0 0 8px}.two p{margin:12px 0 0;color:#dedbd1}.two .duty{color:var(--gold);margin:0 0 8px}.two .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:22px}.two .btn{min-height:48px;font-size:18px;padding:0 18px}.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}.shots figure{margin:0}.shots .z{overflow:hidden;aspect-ratio:3/4}.shots img{width:100%;height:100%;object-fit:cover}figcaption{font-size:15px;line-height:1.35;color:var(--mute);padding-top:8px}.ink figcaption{color:var(--soft)}.steps{list-style:none;counter-reset:s;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}.steps li{counter-increment:s;border-top:4px solid var(--ink);padding-top:14px}.steps li::before{content:counter(s);font:800 44px/1 var(--head);display:block;margin-bottom:6px}.steps b{display:block;font:800 25px/1.05 var(--head);text-transform:uppercase;margin-bottom:6px}.steps span{color:var(--mute)}.qa{margin-top:26px;max-width:820px}.qa details{border-top:1px solid var(--line)}.qa details:last-child{border-bottom:1px solid var(--line)}.qa summary{cursor:pointer;list-style:none;font:600 24px/1.15 var(--head);padding:18px 40px 18px 0;position:relative}.qa summary::-webkit-details-marker{display:none}.qa summary::after{content:"";position:absolute;right:8px;top:24px;width:10px;height:10px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg)}.qa details[open] summary::after{transform:rotate(-135deg);top:30px}.qa details p{margin:0 0 20px;max-width:62ch}.quote .cols{display:grid;grid-template-columns:1fr 1.15fr;grid-template-rows:auto 1fr;gap:0 44px;align-items:start}.quote .qf{grid-column:2;grid-row:1/3}.note{background:var(--gold);color:var(--ink);font:600 19px/1.3 var(--head);padding:12px 16px;margin:20px 0 0;max-width:46ch}.fineprint{font-size:14px;color:#a9a599;margin:12px 0 0;max-width:52ch}.callnow{margin:20px 0 0;font-size:19px}.callnow a{color:var(--gold);font-weight:600;padding:10px 0;display:inline-block}form{background:var(--ink2);border:1px solid var(--line2);padding:24px}.fg{display:grid;grid-template-columns:1fr 1fr;gap:16px}.f{display:flex;flex-direction:column;gap:6px;min-width:0}.f.w{grid-column:1/-1}.f label,.lab{font-weight:600;font-size:16px}.f input,.f select,.f textarea{width:100%;font:16px/1.3 var(--body);color:var(--ink);background:#fff;border:1px solid #bdb8ab;border-radius:3px;padding:13px 12px;min-height:50px}.f textarea{min-height:96px;resize:vertical}.f .err{display:none;color:#ffb4a8;font-size:15px}.f.bad input{border-color:#e0533d;box-shadow:0 0 0 2px #e0533d}.f.bad .err{display:block}.uses{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.uses label{position:relative}.uses input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.uses span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #4a4f56;border-radius:3px;font-size:16px}.uses input:checked+span{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:600}.uses input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}.more{margin-top:16px}.more summary{cursor:pointer;color:var(--gold);font-weight:600;min-height:44px;display:flex;align-items:center}.more[open] summary{margin-bottom:8px}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.go{margin-top:18px}.go .btn{width:100%;min-height:58px;font-size:23px;font-weight:800}.go p{color:#a9a599;font-size:15px;margin:10px 0 0}#qf-err{color:#ffb4a8;margin:14px 0 0}.done{background:var(--ink2);border:1px solid var(--line2);padding:28px}.done h3{font-size:38px;color:var(--gold);margin-bottom:12px}.done p{margin:0 0 8px}.done a{color:var(--gold)}.built{margin:20px 0 0;background:#d6d0c4;color:var(--ink)}.built img{width:100%}.built p{margin:0;padding:12px 16px;font-size:16px;background:#fff}.built b{display:block;font:800 22px/1.1 var(--head);text-transform:uppercase}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}.cards div{background:#fff;padding:20px;border-top:4px solid var(--ink)}.cards b{display:block;font:600 19px/1 var(--head);color:var(--mute);margin-bottom:8px}.cards a,.cards span{font-size:19px;font-weight:600;text-decoration:none}.cards a{display:block;padding:10px 0;margin:-10px 0}.cards a:hover{text-decoration:underline}footer{background:var(--ink);color:#a9a599;padding:34px 0;font-size:15px}footer .wrap{display:flex;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;align-items:center}footer img{height:22px;width:auto}footer nav{display:flex;flex-wrap:wrap;gap:0 20px}footer nav a{padding:12px 0;text-decoration:none;color:#d8d5cb}footer nav a:hover{text-decoration:underline}.phero{background:var(--ink);color:#fff;padding:30px 0 54px}.phero .cols{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}.phero h1{font-size:clamp(44px,5.4vw,74px)}.phero h1 span{color:var(--gold);display:block}.phero .big{font-size:20px;color:#ebe8df;margin:16px 0 24px;max-width:38ch}.phero .row{display:flex;gap:10px;flex-wrap:wrap}.phero img{width:100%;aspect-ratio:4/3;object-fit:cover}.phero img.w{aspect-ratio:3/2}.crumb{font-size:15px;color:#a9a599;margin:0 0 8px}.crumb a{display:inline-block;padding:10px 0;color:#d8d5cb}.txt{max-width:68ch}.txt h2{font-size:clamp(28px,3.4vw,42px);margin:44px 0 12px}.txt h2:first-child{margin-top:0}.txt p,.txt li{margin:0 0 14px}.txt ul,.txt ol{padding-left:22px}.txt a{font-weight:600;text-underline-offset:3px}.pair{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 44px}.pair.d2{grid-template-columns:1fr 1fr}.pair figure{margin:0}.pair img{width:100%;aspect-ratio:3/4;object-fit:cover}.pair.d2 img{aspect-ratio:3/2}.tbl{overflow-x:auto;margin:18px 0 10px;border:1px solid var(--line);background:#fff}table{border-collapse:collapse;width:100%;font-size:17px}th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}thead th{background:var(--ink);color:#fff;font:600 19px/1.1 var(--head)}td b{font-weight:700}.src{font-size:15px;color:var(--mute)}.seeit{display:grid;grid-template-columns:1.3fr 1fr;background:#d6d0c4;margin:0 0 44px;align-items:center;text-decoration:none}.seeit img{width:100%}.seeit div{padding:26px}.seeit b{font:800 32px/1 var(--head);text-transform:uppercase;display:block;margin-bottom:14px}@media (max-width:900px){.top nav .hide{display:none}.steps,.cards{grid-template-columns:1fr 1fr}.shots{grid-template-columns:1fr 1fr}.quote .cols,.phero .cols{grid-template-columns:1fr;gap:26px}.quote .cols{grid-template-rows:none}.quote .qf{grid-column:1;grid-row:auto;order:2}.quote .q2{order:3}.quote .note{margin-top:0}}@media (max-width:640px){.offer .l{display:none}.offer .s{display:inline}section{padding:54px 0}.top .wrap{height:58px;gap:8px;padding:0 14px}.top .logo img{height:19px}.top nav{gap:8px}.top .btn{padding:0 12px;font-size:17px}.top nav .tel{border:2px solid #fff;border-radius:3px;padding:0 12px;font:600 17px/1 var(--head);text-transform:uppercase}.top .tw{display:inline}.top .tn{display:none}.hero picture img{position:relative;height:38svh;min-height:210px;max-height:360px;object-position:50% 22%}.hero::after{background:linear-gradient(180deg,rgba(11,12,13,0) 0,rgba(11,12,13,0) calc(38svh - 90px),#0b0c0d calc(38svh - 4px));max-height:none}.hero .wrap{min-height:0;padding-top:2px;padding-bottom:26px}.hero h1{font-size:clamp(38px,11.9vw,50px)}.hero .sub{font-size:18px;margin:10px 0 18px}.pick .btn{font-size:21px;min-height:58px}.trucks{grid-template-columns:1fr}.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:20px}.steps li{display:grid;grid-template-columns:44px 1fr;column-gap:8px}.steps li::before{grid-row:1/3;margin:0}.steps span{grid-column:2}.fg{grid-template-columns:1fr}form{padding:18px}.cards{grid-template-columns:1fr}.pair{grid-template-columns:1fr 1fr}.pair figure:nth-child(3){display:none}.pair.d2{grid-template-columns:1fr}.pair.d2 figure:nth-child(3){display:block}.phero .btn{flex:1 1 100%}.seeit{grid-template-columns:1fr}table{font-size:16px}th,td{padding:11px 10px}}@media (max-width:640px) and (max-height:700px){.hero picture img{height:30svh;min-height:180px}.hero::after{background:linear-gradient(180deg,rgba(11,12,13,0) 0,rgba(11,12,13,0) 100px,#0b0c0d 178px)}.hero h1{font-size:40px}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+<link rel="preload" as="image" href="assets/tb/img/herop-900.webp" media="(max-width:640px)" fetchpriority="high" />
+<link rel="preload" as="image" imagesrcset="assets/tb/img/hero-1200.webp 1200w, assets/tb/img/hero-1800.webp 1800w, assets/tb/img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width:641px)" fetchpriority="high" />
+<meta name="warm" id="warm" data-href="assets/tb/build.js?v=758db4a2" />
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://bigfoottruckbeds.com/#business",
-  "name": "Bigfoot Truck Beds",
-  "url": "https://bigfoottruckbeds.com/",
-  "description": "Steel truck beds built in Mulberry, Florida, from the people behind Bigfoot Trailers: the light-duty Tracker Series and the heavier-duty Legend Series, for Ford, Chevy, GMC and Ram trucks.",
-  "logo": "https://bigfoottruckbeds.com/assets/simple/icon-512.png",
-  "image": "https://bigfoottruckbeds.com/assets/simple/share-bed.jpg",
-  "telephone": "+1-813-295-1151",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "4320 State Road 60 W",
-    "addressLocality": "Mulberry",
-    "addressRegion": "FL",
-    "postalCode": "33860",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "15:00"
-    }
-  ],
-  "hasMap": "https://www.google.com/maps?cid=16795589760545321650",
-  "sameAs": [
-    "https://www.facebook.com/bigfoottruckbeds",
-    "https://www.google.com/maps?cid=16795589760545321650"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Steel truck beds",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Bigfoot Tracker Series truck bed",
-          "provider": {"@id": "https://bigfoottruckbeds.com/#business"},
-          "description": "Light-duty steel truck bed series, with options. Ask for a quote.",
-          "image": "https://bigfoottruckbeds.com/assets/simple/legend/compare-tracker.jpg"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Bigfoot Legend Series truck bed",
-          "provider": {"@id": "https://bigfoottruckbeds.com/#business"},
-          "description": "Heavier-duty steel truck bed series, with options. Ask for a quote.",
-          "image": "https://bigfoottruckbeds.com/assets/simple/legend/compare-legend.jpg"
-        }
-      }
-    ]
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "@id": "https://bigfoottruckbeds.com/#business",
+ "name": "Bigfoot Truck Beds",
+ "url": "https://bigfoottruckbeds.com/",
+ "description": "Steel flatbed truck beds built in Mulberry, Florida, from the people behind Bigfoot Trailers: the light-duty Tracker Series and the heavier-duty Legend Series, for Ford, Chevy, GMC and Ram trucks.",
+ "logo": "https://bigfoottruckbeds.com/assets/simple/icon-512.png",
+ "image": "https://bigfoottruckbeds.com/assets/simple/share-bed.jpg",
+ "telephone": "+1-813-295-1151",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "4320 State Road 60 W",
+  "addressLocality": "Mulberry",
+  "addressRegion": "FL",
+  "postalCode": "33860",
+  "addressCountry": "US"
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "opens": "09:00",
+   "closes": "15:00"
   }
+ ],
+ "hasMap": "https://www.google.com/maps?cid=16795589760545321650",
+ "sameAs": [
+  "https://www.facebook.com/bigfoottruckbeds",
+  "https://www.google.com/maps?cid=16795589760545321650"
+ ],
+ "hasOfferCatalog": {
+  "@type": "OfferCatalog",
+  "name": "Steel truck beds",
+  "itemListElement": [
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Bigfoot Tracker Series truck bed",
+     "provider": {
+      "@id": "https://bigfoottruckbeds.com/#business"
+     },
+     "description": "Light-duty steel truck bed series, with options. Ask for a quote.",
+     "image": "https://bigfoottruckbeds.com/assets/simple/legend/compare-tracker.jpg",
+     "url": "https://bigfoottruckbeds.com/tracker-truck-bed.html"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Bigfoot Legend Series truck bed",
+     "provider": {
+      "@id": "https://bigfoottruckbeds.com/#business"
+     },
+     "description": "Heavier-duty steel truck bed series, with options. Ask for a quote.",
+     "image": "https://bigfoottruckbeds.com/assets/simple/legend/compare-legend.jpg",
+     "url": "https://bigfoottruckbeds.com/legend-truck-bed.html"
+    }
+   }
+  ]
+ }
 }
 </script>
-<style>
-:root{
-  --ink:#0b0c0d; --ink2:#16181b; --paper:#f6f4ee; --white:#fff; --line:#dcd8cd; --mute:#5d5a53; --gold:#edc108; --gold-d:#c9a300;
-  --wrap:1120px; --gut:20px;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Barlow,system-ui,-apple-system,"Segoe UI",sans-serif}
-img{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.02;margin:0;text-transform:uppercase;letter-spacing:.005em}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:4px;font:700 18px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-gold{background:var(--gold);color:var(--ink)}
-.btn-gold:hover{background:var(--gold-d)}
-.btn-line{border-color:currentColor;color:inherit;background:transparent}
-.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-
-/* header */
-.top{position:sticky;top:0;z-index:10;background:var(--ink);color:var(--white);border-bottom:3px solid var(--gold)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.top .logo{display:flex;align-items:center;min-height:44px}
-.top .logo img{height:26px;width:auto}
-.top .acts{display:flex;align-items:center;gap:14px}
-.top .tel{display:inline-flex;align-items:center;min-height:44px;color:var(--white);text-decoration:none;font-weight:600;white-space:nowrap}
-.top .tel .tel-word{display:none}
-.top .btn{min-height:44px;padding:0 16px;font-size:16px}
-
-/* hero */
-/* 11/23/26: the hero never grows taller than the window, so the two buttons stay on screen on a normal laptop
-   (1366x768 leaves about 650px). Same 782px height as before on tall windows. */
-.hero{position:relative;display:flex;align-items:center;padding:0;min-height:min(782px,calc(100vh - 71px));background:var(--ink) url(assets/simple/hero-bed.jpg) right center/auto 100% no-repeat;color:var(--white)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,12,13,.92) 0%,rgba(11,12,13,.7) 34%,rgba(11,12,13,0) 62%)}
-.hero .wrap{position:relative;width:100%;padding-top:44px;padding-bottom:44px}
-.hero h1{font-size:clamp(44px,6.4vw,84px);max-width:11ch}
-.hero h1 span{color:var(--gold)}
-.hero p{font-size:20px;max-width:34ch;margin:18px 0 28px;color:#e9e6dd}
-.hero .row{display:flex;gap:12px;flex-wrap:wrap}
-.hero .btn-line{color:var(--white)}
-/* Year-end offer, live 12/18/26. offer.js hides every [data-offer] after 11:59 PM ET Dec 31, 2026 */
-.offer{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 22px;padding:10px 16px 10px 0;border-top:3px solid var(--gold);border-bottom:1px solid rgba(255,255,255,.18);max-width:40ch}
-.offer b{font:800 clamp(30px,3.4vw,44px)/.9 "Barlow Condensed",sans-serif;color:var(--gold);letter-spacing:-.01em}
-.offer span{font:600 18px/1.25 "Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff}
-.offer-note{background:var(--gold);color:var(--ink);font:700 17px/1.3 "Barlow Condensed",sans-serif;letter-spacing:.02em;padding:10px 14px;margin:0 0 16px;max-width:46ch}
-.offer-fine{font-size:13px;color:#a7a397;margin-top:8px}
-[data-offer][hidden]{display:none!important}
-
-/* sections */
-section{padding:72px 0}
-.kick{font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
-h2{font-size:clamp(34px,4.4vw,52px)}
-.lead{font-size:19px;color:var(--mute);max-width:56ch;margin:14px 0 0}
-
-.what ul{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.what li{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--gold);padding:20px 20px 22px}
-.what li b{display:block;font:800 22px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:6px}
-.what li span{color:var(--mute)}
-/* 11/23/26: the two lines. 11/24/26: the Legend Series has real photos now (its own section below), so both cards carry the same weight.
-   11/25/26: Tracker Series = light duty, Legend Series = heavier duty, options on both; specs not public yet. */
-.series{display:grid;gap:14px;margin-top:30px;grid-template-columns:1fr 1fr}
-.series article{background:var(--ink);color:var(--white);padding:24px 24px 22px;border-top:4px solid var(--gold);display:flex;flex-direction:column}
-.series article.soon{background:var(--white);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--ink)}
-.series .tag{font:700 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
-.series .soon .tag{color:var(--mute)}
-.series h3{font-size:clamp(30px,3.4vw,40px)}
-.series p{margin:10px 0 0;color:#d9d5ca}
-.series .soon p{color:var(--mute)}
-.series a{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--gold);font-weight:600;text-decoration:none}
-.series a:hover{text-decoration:underline}
-
-.bed{background:var(--ink);color:var(--white)}
-.bed .lead{color:#c9c5ba}
-/* 11/23/26: the bed photos are tall (3 by 4). They used to be cropped into small wide boxes, which cut the subject out.
-   Now each tile keeps the photo's own shape, four across on a desktop and two across on a phone. */
-.bed .grid{display:grid;gap:12px;margin-top:28px;grid-template-columns:repeat(4,1fr)}
-.bed figure{margin:0}
-.bed .ph{aspect-ratio:3/4;overflow:hidden;background:#16181b}
-.bed img{width:100%;height:100%;object-fit:cover}
-.bed figcaption{font-size:15px;line-height:1.35;color:#c9c5ba;padding-top:8px}
-
-/* 11/24/26 v2: the Legend Series (real photos, plates blurred). One big photo and five around it. */
-.legend{background:var(--white);border-bottom:1px solid var(--line)}
-.legend .lg-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
-.legend .lg-head .lead{margin:0}
-.legend .grid{display:grid;gap:10px;margin-top:30px;grid-template-columns:repeat(3,1fr)}
-.legend figure{margin:0;position:relative;overflow:hidden;background:#16181b}
-.legend figure.big{grid-column:span 2;grid-row:span 2}
-.legend .grid.g3{max-width:960px}
-.legend .ph{aspect-ratio:3/2;height:100%}
-.legend img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.legend figure:hover img{transform:scale(1.03)}
-.legend figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 11px;background:linear-gradient(0deg,rgba(11,12,13,.88),rgba(11,12,13,0));color:#fff;font:700 15px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase}
-.legend figcaption b{color:var(--gold);margin-right:8px;letter-spacing:.14em}
-/* 11/24/26 v2: Tracker or Legend, side by side (replaces the Bigfoot Trailers crew section). 11/25: in-development framing */
-.vs{background:var(--ink);color:var(--white);position:relative;overflow:hidden}
-.vs::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(237,193,8,.07) 0%,rgba(237,193,8,0) 42%);pointer-events:none}
-.vs .wrap{position:relative}
-.vs .kick{color:var(--gold)}
-.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
-.vs article{background:var(--ink2);border:1px solid #2b2f34;display:flex;flex-direction:column}
-.vs article.legend-card{border-color:var(--gold)}
-.vs .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
-.vs .ph img{width:100%;height:100%;object-fit:cover}
-.vs .badge{position:absolute;left:0;bottom:0;background:var(--gold);color:var(--ink);font:800 clamp(22px,2.4vw,30px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em;padding:12px 34px 12px 18px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
-.vs .body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
-.vs .tag{font:700 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
-.vs .line{font:800 clamp(24px,2.6vw,32px)/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 16px}
-.vs .has{font-size:14px;color:#a7a397;margin:0 0 6px;text-transform:uppercase;letter-spacing:.08em}
-.vs ul{list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}
-.vs li{position:relative;padding-left:18px;color:#e9e6dd}
-.vs li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
-.vs .btn{margin-top:auto;align-self:flex-start}
-.vs .btn-line{color:var(--white)}
-.vs-note{margin:22px 0 0;color:#c9c5ba}
-.shop .grid{display:grid;gap:14px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.shop figure{margin:0;background:var(--white);border:1px solid var(--line)}
-.shop img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.shop figcaption{padding:12px 14px 14px}
-.shop figcaption b{display:block;font:800 20px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
-.shop figcaption span{color:var(--mute);font-size:15px}
-
-.who{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.who .cols{display:grid;gap:36px;align-items:center;grid-template-columns:1fr 1fr}
-.who img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-.who-ph{margin:0}
-.who-ph figcaption{font-size:14px;color:var(--mute);padding-top:6px}
-.who p{font-size:19px;margin:14px 0 0;max-width:46ch}
-
-/* quote */
-.quote{background:var(--ink);color:var(--white)}
-.quote .cols{display:grid;gap:40px;grid-template-columns:1fr 1.25fr;align-items:start}
-.quote .lead{color:#c9c5ba}
-.quote .call{margin-top:22px;font-size:18px}
-.quote .call a{display:inline-block;padding:10px 0;color:var(--gold);font-weight:600}
-form{background:var(--ink2);border:1px solid #2b2f34;padding:24px}
-.fgrid{display:grid;gap:14px;grid-template-columns:1fr 1fr}
-.f{display:flex;flex-direction:column;gap:6px}
-.f.wide{grid-column:1/-1}
-.f label{font-weight:600;font-size:15px}
-.f input,.f select,.f textarea{width:100%;font:16px Barlow,sans-serif;color:var(--ink);background:var(--white);border:1px solid #c4bfb2;border-radius:4px;padding:12px}
-.f textarea{min-height:110px;resize:vertical}
-.f .err{display:none;color:#ffb4a8;font-size:14px}
-.f.invalid input{border-color:#e0533d}
-.f.invalid .err{display:block}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.go{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:18px}
-.fine{color:#a7a397;font-size:14px;margin:0}
-#qf-err{color:#ffb4a8;margin:14px 0 0}
-.done{background:var(--ink2);border:1px solid #2b2f34;border-left:4px solid var(--gold);padding:28px}
-.done h3{font-size:34px;margin:6px 0 10px}
-.done p{margin:0 0 8px;color:#dcd8cd}
-.done a{color:var(--gold)}
-
-/* contact + footer */
-.contact .cols{display:grid;gap:14px;margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.contact .card{background:var(--white);border:1px solid var(--line);padding:20px}
-.contact .card b{display:block;font:800 18px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--mute);margin-bottom:8px;letter-spacing:.06em}
-.contact .card a,.contact .card span{font-size:20px;font-weight:600;text-decoration:none}
-.contact .card a{display:block;padding:7px 0;margin:-7px 0}
-.contact .card a:hover{text-decoration:underline}
-.done a{display:inline-block;padding:10px 0}
-footer{background:var(--ink);color:#a7a397;padding:34px 0;font-size:15px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-footer img{height:22px;width:auto}
-footer a{display:inline-block;padding:13px 0;color:#a7a397}
-
-@media (min-width:641px) and (max-width:1100px){
-  /* tablets and small windows: the headline sits over the bed here, so the dark side of the photo reaches further */
-  .hero::before{background:linear-gradient(90deg,rgba(11,12,13,.93) 0%,rgba(11,12,13,.74) 44%,rgba(11,12,13,.16) 78%,rgba(11,12,13,0) 100%)}
-}
-@media (max-width:860px){
-  .series{grid-template-columns:1fr}
-  .bed .grid{grid-template-columns:repeat(2,1fr);gap:10px}
-  .legend .grid{grid-template-columns:repeat(2,1fr);gap:8px}
-  .legend figure.big,.legend figure.last{grid-column:span 2;grid-row:auto}
-  .legend .grid.g3{grid-template-columns:1fr}
-  .legend .lg-head{grid-template-columns:1fr;gap:0}
-  .legend .lg-head .lead{margin-top:14px}
-  .vs-grid{grid-template-columns:1fr}
-  .vs ul{grid-template-columns:1fr}
-  .who .cols,.quote .cols{grid-template-columns:1fr}
-  .who-ph{order:-1}
-}
-@media (max-width:640px){
-  body{font-size:16px}
-  /* header: the phone number becomes a Call button that stays on screen with the header */
-  .top .wrap{gap:10px}
-  .top .logo img{height:20px}
-  .top .acts{gap:8px}
-  .top .btn{padding:0 12px}
-  .top .tel{justify-content:center;padding:0 12px;border:2px solid var(--white);border-radius:4px;font:700 16px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase}
-  .top .tel .tel-word{display:inline}
-  .top .tel .tel-num{display:none}
-  /* hero: fills the first screen exactly. The photo sits on top and takes whatever height is left over, so the
-     headline and BOTH buttons are on screen without scrolling (checked at 375x667, 390x844, 412x915). */
-  .hero{flex-direction:column;align-items:stretch;min-height:calc(100vh - 71px);min-height:calc(100svh - 71px);background:var(--ink)}
-  .hero::before{position:static;flex:1000 1 0;min-height:190px;max-height:93vw;background:linear-gradient(180deg,rgba(11,12,13,0) 70%,rgba(11,12,13,1) 100%),url(assets/simple/hero-bed-phone.jpg) center 20%/cover no-repeat}
-  .hero .wrap{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;padding-top:6px;padding-bottom:22px}
-  .hero h1{font-size:44px}
-  .hero p{font-size:18px;margin:14px 0 20px}
-  .hero .btn{flex:1 1 100%}
-  section{padding:52px 0}
-  .fgrid{grid-template-columns:1fr}
-  form{padding:18px}
-  .go .btn{width:100%}
-}
-@media (max-width:640px) and (max-height:700px){
-  .hero h1{font-size:40px}
-  .hero p{font-size:16px;margin:10px 0 16px}
-}
-@media (max-width:359px){
-  .top .logo img{height:17px}
-  .top .btn,.top .tel{padding:0 9px;font-size:15px}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
 </head>
-<body>
+<body class="paper">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="#main" aria-label="Bigfoot Truck Beds"><img src="assets/img/logo.svg" alt="Bigfoot Truck Beds" width="293" height="45" /></a>
+<nav aria-label="Main"><a class="hide" href="build.html">Build yours</a><a class="hide" href="tracker-truck-bed.html">Tracker</a><a class="hide" href="legend-truck-bed.html">Legend</a><a class="hide" href="truck-bed-sizes.html">Sizes</a><a class="tel" href="tel:+18132951151" data-phone aria-label="Call (813) 295-1151"><span class="tw">Call</span><span class="tn">(813) 295-1151</span></a><a class="btn gold" href="#quote">Get a quote</a></nav>
+</div></header>
+<div class="offer" data-offer><b>$200 off</b> <span class="l">a Tracker or Legend with a $500 deposit by Dec 31, 2026</span><span class="s">with a $500 deposit by Dec 31</span></div>
+<main id="main">
+<section class="hero" aria-label="Bigfoot Truck Beds" style="padding:0"><picture><source media="(max-width:640px)" srcset="assets/tb/img/herop-900.webp" /><img src="assets/tb/img/hero-1800.webp" srcset="assets/tb/img/hero-1200.webp 1200w, assets/tb/img/hero-1800.webp 1800w, assets/tb/img/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1200" alt="The first Bigfoot Tracker Series steel truck bed, seen from the rear corner" fetchpriority="high" /></picture>
+<div class="wrap">
+<h1>Steel truck beds, <span>built in Mulberry</span></h1>
+<p class="sub">Flatbeds for Ford, Chevy, GMC and Ram, from the people behind Bigfoot Trailers.</p>
+<p class="from">Beds from $4,799</p><div class="pick"><p>What do you drive? See a bed on it</p><div class="row"><a class="btn gold" href="build.html#ford.f350.crew.lb.drw.white.tracker">Ford</a><a class="btn gold" href="build.html#gm.m3500.crew.lb.drw.white.tracker">Chevy / GMC</a><a class="btn gold" href="build.html#ram.r3500.crew.lb.drw.white.tracker">Ram</a></div></div>
+<p class="or">Or call the shop, <a href="tel:+18132951151" data-phone>(813) 295-1151</a></p>
+</div></section>
 
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="Bigfoot Truck Beds"><img src="assets/img/logo.svg" alt="Bigfoot Truck Beds" width="293" height="45" /></a>
-    <div class="acts">
-      <a class="tel" href="tel:+18132951151" data-phone aria-label="Call (813) 295-1151"><span class="tel-word">Call</span><span class="tel-num">(813) 295-1151</span></a>
-      <a class="btn btn-gold" href="#quote">Get a quote</a>
-    </div>
-  </div>
-</header>
+<section class="white"><div class="wrap">
+<h2>Put one on your truck</h2>
+<p class="lead">Pick the make, cab, bed length and rear wheels. You'll see the bed sitting on it in a couple of seconds. Then send it to the shop for a number.</p>
+<div class="trucks">
+<a href="build.html#ford.f350.crew.lb.drw.white.tracker"><img src="assets/tb/img/r-dually.webp" width="1000" height="750" alt="Drawing of a Bigfoot Tracker truck bed on a white Ford F-350 crew cab dually" loading="lazy" decoding="async" /><span>8 ft bed dually</span></a>
+<a href="build.html#gm.m2500.crew.sb.srw.red.tracker"><img src="assets/tb/img/r-short.webp" width="1000" height="750" alt="Drawing of a Bigfoot Tracker truck bed on a red Chevy 2500 crew cab with the short bed taken off" loading="lazy" decoding="async" /><span>Short bed, single rear wheel</span></a>
+<a href="build.html#ram.r4500.crew.cc84.drw.white.legend"><img src="assets/tb/img/r-cc.webp" width="1000" height="750" alt="Drawing of a Bigfoot Legend truck bed on a white Ram crew cab and chassis" loading="lazy" decoding="async" /><span>Cab and chassis</span></a>
+</div></div></section>
 
-<main id="top">
+<section class="ink" id="beds"><div class="wrap">
+<h2>Tracker or Legend</h2>
+<p class="lead">Two steel flatbeds, both built in Mulberry, with options on both.</p>
+<div class="two">
+<article><div class="ph"><img src="assets/tb/img/tracker-1200.webp" srcset="assets/tb/img/tracker-640.webp 640w, assets/tb/img/tracker-1200.webp 1200w" sizes="(max-width:640px) 100vw, 560px" width="1200" height="900" alt="The first Bigfoot Tracker Series steel truck bed, seen from the rear" loading="lazy" decoding="async" /></div><div class="b"><p class="duty">Light duty</p><h3>Tracker Series</h3><p>The one in the photo is the first we finished. It has a headache rack with our name cut in the steel, a diamond plate deck, a gooseneck ball and LED tail lights.</p><div class="acts"><a class="btn gold" href="build.html#ford.f350.crew.lb.drw.white.tracker">See it on your truck</a><a class="btn lined" href="tracker-truck-bed.html">Tracker</a></div></div></article>
+<article><div class="ph"><img src="assets/tb/img/legend-1200.webp" srcset="assets/tb/img/legend-640.webp 640w, assets/tb/img/legend-1200.webp 1200w" sizes="(max-width:640px) 100vw, 560px" width="1200" height="900" alt="Bigfoot Legend Series steel truck bed on a white Ram crew cab" loading="lazy" decoding="async" /></div><div class="b"><p class="duty">Heavier duty</p><h3>Legend Series</h3><p>The one in the photo is on a Ram crew cab with dual rear wheels. It has a toolbox under the front of the bed and a headache rack with the footprints cut in.</p><div class="acts"><a class="btn gold" href="build.html#ram.r3500.crew.lb.drw.white.legend">See it on your truck</a><a class="btn lined" href="legend-truck-bed.html">Legend</a></div></div></article>
+</div></div></section>
 
-<section class="hero" aria-label="Bigfoot Truck Beds">
-  <div class="wrap">
-    <h1>Steel truck beds, <span>built in Mulberry</span></h1>
-    <p>From the people behind Bigfoot Trailers. Steel flatbeds for Ford, Chevy, GMC and Ram.</p>
-    <div class="offer" data-offer><b>$200 off</b><span>Tracker or Legend with a $500 deposit<br />by Dec 31, 2026</span></div>
-    <div class="row">
-      <a class="btn btn-gold" href="#quote">Get a quote</a>
-      <a class="btn btn-line" href="tel:+18132951151" data-phone>Call (813) 295-1151</a>
-    </div>
-  </div>
-</section>
+<section class="white" id="first-bed"><div class="wrap">
+<h2>First Tracker off the floor</h2>
+<div class="shots">
+<figure><div class="z"><img src="assets/tb/img/rack2-760.webp" srcset="assets/tb/img/rack2-420.webp 420w, assets/tb/img/rack2-760.webp 760w" sizes="(max-width:900px) 50vw, 280px" width="760" height="1014" alt="Headache rack on the first Bigfoot Tracker Series bed, with BIGFOOT BEDS cut into the steel" loading="lazy" decoding="async" /></div><figcaption>The headache rack</figcaption></figure>
+<figure><div class="z"><img src="assets/tb/img/ball-760.webp" srcset="assets/tb/img/ball-420.webp 420w, assets/tb/img/ball-760.webp 760w" sizes="(max-width:900px) 50vw, 280px" width="760" height="1013" alt="Diamond plate deck and gooseneck ball on a Bigfoot Tracker Series bed" loading="lazy" decoding="async" /></div><figcaption>Diamond plate deck and gooseneck ball</figcaption></figure>
+<figure><div class="z"><img src="assets/tb/img/lights2-760.webp" srcset="assets/tb/img/lights2-420.webp 420w, assets/tb/img/lights2-760.webp 760w" sizes="(max-width:900px) 50vw, 280px" width="760" height="1013" alt="Corner of a Bigfoot Tracker Series bed with LED tail lights" loading="lazy" decoding="async" /></div><figcaption>LED tail lights</figcaption></figure>
+<figure><div class="z"><img src="assets/tb/img/rear-760.webp" srcset="assets/tb/img/rear-420.webp 420w, assets/tb/img/rear-760.webp 760w" sizes="(max-width:900px) 50vw, 280px" width="760" height="1013" alt="Rear of a Bigfoot Tracker Series bed with the footprints and BIGFOOT cut into the steel" loading="lazy" decoding="async" /></div><figcaption>Our name, cut in the steel</figcaption></figure>
+</div></div></section>
 
-<section class="what" id="what">
-  <div class="wrap">
-    <p class="kick">What we build</p>
-    <h2>Two series of steel truck beds</h2>
-    <p class="lead">The Tracker Series and the Legend Series are both steel flatbeds, built in Mulberry, with options on both. Tell us the year, make and model and we'll quote the one that fits.</p>
-    <div class="series">
-      <article>
-        <p class="tag">Light duty</p>
-        <h3>Tracker Series</h3>
-        <p>Our light-duty line, with options. The first one is in the photos below.</p>
-        <a href="#first-bed">See the Tracker</a>
-      </article>
-      <article>
-        <p class="tag">Heavier duty</p>
-        <h3>Legend Series</h3>
-        <p>Our heavier-duty line, with options too.</p>
-        <a href="#legend">See the Legend</a>
-      </article>
-    </div>
-    <ul>
-      <li><b>Ford, Chevy, GMC, Ram</b><span>Tell us what you drive.</span></li>
-      <li><b>Pickup or cab and chassis</b><span>Single or dual rear wheel.</span></li>
-      <li><b>Built to order</b><span>Cut, bent and welded in Mulberry, not shipped in.</span></li>
-      <li><b>Not sure which one?</b><span>Send us the truck. We'll tell you.</span></li>
-    </ul>
-  </div>
-</section>
+<section class="paper"><div class="wrap">
+<h2>How it goes</h2>
+<ol class="steps">
+<li><b>Send your truck</b><span>Build it here or call. Year, make, model and what you haul.</span></li>
+<li><b>We call you</b><span>Someone from the shop goes over the bed and the options with you and gives you a number.</span></li>
+<li><b>Bring it in</b><span>We measure your truck in Mulberry and write up the estimate.</span></li>
+<li><b>We build it</b><span>A deposit starts the build.</span></li>
+</ol></div></section>
 
-<!-- Filled from assets/simple/first-bed.js. Stays hidden until the first-bed photos are added. -->
-<section class="bed" id="first-bed" hidden>
-  <div class="wrap">
-    <p class="kick" style="color:#c9c5ba">The first one</p>
-    <h2>First Tracker off the floor</h2>
-    <p class="lead" id="bed-lead">The first Tracker Series bed, our light-duty line, built in Mulberry.</p>
-    <div class="grid" id="bed-grid"></div>
-  </div>
-</section>
+<section class="white"><div class="wrap">
+<h2>What people ask us</h2>
+<div class="qa">
+<details><summary>What size bed fits my truck?</summary><p>It comes down to the distance from the back of the cab to the center of the rear axle, and whether you have single or dual rear wheels. Our <a href="truck-bed-sizes.html">size page</a> shows how to measure it and the usual sizes. We measure your truck before we build.</p></details>
+<details><summary>How much is a truck bed?</summary><p>Beds start at $4,799. Your truck, the size and the options move it from there. Send your truck or call and the shop gives you the exact number.</p></details>
+<details><summary>Do you put it on for me?</summary><p>Yes. We can mount it at the shop in Mulberry. If you only want the bed, tell us when we call.</p></details>
+<details><summary>Can I pull a gooseneck with it?</summary><p>The first Tracker has a gooseneck ball right in the deck. Tell us what you pull and how much it weighs and we'll quote the bed for that. <a href="gooseneck-truck-bed.html">More on gooseneck beds</a>.</p></details>
+<details><summary>Where are you?</summary><p>4320 State Road 60 W in Mulberry, Florida, south of Lakeland and east of Brandon and Tampa. We're here Monday to Friday, 9 AM to 3 PM.</p></details>
+</div></div></section>
 
-<!-- 11/24/26: the Legend Series, first real photos. Plain img tags (no script), so the build finds and ships them by itself. -->
-<section class="legend" id="legend">
-  <div class="wrap">
-    <div class="lg-head">
-      <div>
-        <p class="kick">Heavier duty</p>
-        <h2>The Legend Series</h2>
-      </div>
-      <p class="lead">Our heavier-duty line, with options. This one is on a Ram crew cab. Ask us about it when you call.</p>
-    </div>
-    <div class="grid g3">
-      <figure><div class="ph"><img src="assets/simple/legend/legend-side.jpg" alt="Bigfoot Legend Series truck bed on a white Ram crew cab, side view" loading="lazy" width="1200" height="800" /></div><figcaption><b>01</b>On a Ram crew cab</figcaption></figure>
-      <figure><div class="ph"><img src="assets/simple/legend/legend-front.jpg" alt="Bigfoot Legend Series truck bed on a white Ram crew cab, from the front corner" loading="lazy" width="1200" height="800" /></div><figcaption><b>02</b>From the front</figcaption></figure>
-      <figure><div class="ph"><img src="assets/simple/legend/legend-rack-toolbox.jpg" alt="Headache rack with the Bigfoot footprints cut in, on a Legend Series bed" loading="lazy" width="1200" height="800" /></div><figcaption><b>03</b>The headache rack</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- 11/24/26: was the Bigfoot Trailers shop/crew section (Drew: no staff photos). Now the two lines side by side, real photos only. -->
-<section class="vs" id="compare">
-  <div class="wrap">
-    <p class="kick">Two series</p>
-    <h2>Tracker or Legend</h2>
-    <div class="vs-grid">
-      <article>
-        <div class="ph"><img src="assets/simple/legend/compare-tracker.jpg" alt="The first Bigfoot Tracker Series steel truck bed, seen from the rear" loading="lazy" width="1200" height="900" /><span class="badge">Tracker Series</span></div>
-        <div class="body">
-          <p class="tag">Light duty</p>
-          <p class="line">The light-duty line</p>
-          <p class="has">At a glance</p>
-          <ul><li>Light duty</li><li>Options available</li><li>Built in Mulberry</li><li>Ford, Chevy, GMC, Ram</li></ul>
-          <a class="btn btn-line" href="#quote">Quote a Tracker</a>
-        </div>
-      </article>
-      <article class="legend-card">
-        <div class="ph"><img src="assets/simple/legend/compare-legend.jpg" alt="Bigfoot Legend Series steel truck bed on a Ram crew cab" loading="lazy" width="1200" height="900" /><span class="badge">Legend Series</span></div>
-        <div class="body">
-          <p class="tag">Heavier duty</p>
-          <p class="line">The heavier-duty line</p>
-          <p class="has">At a glance</p>
-          <ul><li>Heavier duty</li><li>Options available</li><li>Built in Mulberry</li><li>Ford, Chevy, GMC, Ram</li></ul>
-          <a class="btn btn-gold" href="#quote">Quote a Legend</a>
-        </div>
-      </article>
-    </div>
-    <p class="vs-note">Not sure which one fits your truck? Send us the year, make and model and we'll tell you.</p>
-  </div>
-</section>
-
-<section class="who" id="who">
-  <div class="wrap cols">
-    <div>
-      <p class="kick">Who we are</p>
-      <h2>Part of the Bigfoot family</h2>
-      <p>Bigfoot Truck Beds is the truck bed company of the Bigfoot family, at 4320 State Road 60 W in Mulberry, Florida. That puts the shop south of Lakeland and east of Brandon and Tampa.</p>
-      <p>When you call, you talk to the people who build it.</p>
-    </div>
-    <figure class="who-ph"><img src="assets/simple/who-tracker.jpg" alt="The first Bigfoot Tracker Series truck bed in the shop doorway" loading="lazy" width="1200" height="800" /><figcaption>The first Tracker Series bed</figcaption></figure>
-  </div>
-</section>
-
-<!-- 11/25/26 pm: back to "Get a quote" (Drew). Quote form: posts to the Truck Beds portal (portal/app.py POST /quote), which saves it, lists it for the shop and emails it. -->
-<section class="quote" id="quote">
-  <div class="wrap cols">
-    <div>
-      <p class="kick" style="color:#c9c5ba">Get a quote</p>
-      <h2>Tell us about your truck</h2>
-      <p class="lead">Fill this in and someone from the shop will call you to talk it through and give you a number. Just want first word when the full specs are out? Send it and say so in the last box.</p>
-      <p class="offer-note" data-offer>Year-end offer: put $500 down on a Tracker or Legend bed by Dec 31 and take $200 off. Send this form or call and the shop will set it up.</p>
-      <p class="call">Rather talk now? <a href="tel:+18132951151" data-phone>(813) 295-1151</a></p>
-      <p class="offer-fine" data-offer>$200 off one Tracker Series or Legend Series bed when a $500 deposit is placed by 11:59 PM Eastern, December 31, 2026.</p>
-    </div>
-    <div>
-      <form id="qf" novalidate>
-        <div class="fgrid">
-          <div class="f" data-f="name"><label for="qf-name">Name *</label><input id="qf-name" name="name" type="text" maxlength="80" autocomplete="name" required /><span class="err">Add your name.</span></div>
-          <div class="f" data-f="phone"><label for="qf-phone">Phone *</label><input id="qf-phone" name="phone" type="tel" maxlength="30" autocomplete="tel" inputmode="tel" required /><span class="err">Add a phone number we can call.</span></div>
-          <div class="f" data-f="email"><label for="qf-email">Email</label><input id="qf-email" name="email" type="email" maxlength="120" autocomplete="email" inputmode="email" /><span class="err">Check the email, or leave it blank.</span></div>
-          <div class="f" data-f="place"><label for="qf-place">City or ZIP</label><input id="qf-place" name="place" type="text" maxlength="80" autocomplete="postal-code" /></div>
-          <div class="f wide" data-f="truck"><label for="qf-truck">Your truck (year, make, model)</label><input id="qf-truck" name="truck" type="text" maxlength="120" placeholder="2021 Ford F-350 dually" /></div>
-          <div class="f wide" data-f="bed"><label for="qf-bed">Pickup or cab and chassis?</label>
-            <select id="qf-bed" name="bed"><option>Not sure yet</option><option>Pickup</option><option>Cab and chassis</option></select></div>
-          <div class="f wide" data-f="notes"><label for="qf-notes">Anything else</label><textarea id="qf-notes" name="notes" maxlength="1500" placeholder="What you haul, light or heavy duty, gooseneck or not, when you need it"></textarea></div>
-        </div>
-        <div class="hp" aria-hidden="true"><label for="qf-extra">Leave this empty</label><input id="qf-extra" name="bf_extra" type="text" tabindex="-1" autocomplete="off" /></div>
-        <p id="qf-err" role="alert" hidden></p>
-        <div class="go">
-          <button class="btn btn-gold" id="qf-send" type="submit">Get a quote</button>
-          <p class="fine">We only use this to call you back about your bed.</p>
-        </div>
-      </form>
-      <div class="done" id="qf-done" tabindex="-1" hidden>
-        <p class="kick" style="color:var(--gold);margin:0">Request sent</p>
-        <h3 id="qf-done-h">Got it</h3>
-        <p id="qf-done-p">Someone from the shop will call you soon.</p>
-        <p>Need us sooner? Call <a href="tel:+18132951151" data-phone>(813) 295-1151</a>, Monday to Friday, 9 AM to 3 PM.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <p class="kick">Contact</p>
-    <h2>Call the shop</h2>
-    <div class="cols">
-      <div class="card"><b>Phone</b><a href="tel:+18132951151" data-phone>(813) 295-1151</a></div>
-      <div class="card"><b>Shop</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Bigfoot+Truck+Beds+4320+State+Road+60+W+Mulberry+FL+33860" rel="noopener" target="_blank" aria-label="Directions to Bigfoot Truck Beds, 4320 State Road 60 W, Mulberry, FL 33860 (opens Google Maps)">4320 State Road 60 W<br />Mulberry, FL 33860</a></div>
-      <div class="card"><b>Hours</b><span>Monday to Friday<br />9 AM to 3 PM</span></div>
-      <div class="card"><b>Facebook</b><a href="https://www.facebook.com/bigfoottruckbeds" rel="noopener" target="_blank" aria-label="Bigfoot Truck Beds on Facebook (opens in a new tab)">Bigfoot Truck Beds</a></div>
-    </div>
-  </div>
-</section>
-
+<section class="ink quote" id="quote"><div class="wrap cols">
+<div class="q1">
+<h2>Tell us what you drive</h2>
+<p class="lead">Name, phone and your truck. Someone from the shop calls you, talks it through and gives you a number.</p>
+</div>
+<div class="q2">
+<p class="note" data-offer>Put $500 down on a Tracker or Legend by Dec 31 and take $200 off. Send this or call and the shop will set it up.</p>
+<p class="callnow">Rather talk now? <a href="tel:+18132951151" data-phone>(813) 295-1151</a></p>
+<p class="fineprint" data-offer>$200 off one Tracker Series or Legend Series bed when a $500 deposit is placed by 11:59 PM Eastern, December 31, 2026.</p>
+</div>
+<div class="qf">
+<form id="qf" novalidate>
+<div class="fg">
+<div class="f" data-f="name"><label for="qf-name">Name</label><input id="qf-name" name="name" type="text" maxlength="80" autocomplete="name" required aria-describedby="e-name" /><span class="err" id="e-name">Add your name.</span></div>
+<div class="f" data-f="phone"><label for="qf-phone">Phone</label><input id="qf-phone" name="phone" type="tel" maxlength="30" autocomplete="tel" inputmode="tel" required aria-describedby="e-phone" /><span class="err" id="e-phone">Add a phone number we can call, with the area code.</span></div>
+<div class="f w" data-f="truck"><label for="qf-truck">Your truck</label><input id="qf-truck" name="truck" type="text" maxlength="110" placeholder="2019 F-350 dually, 8 ft bed" /></div>
+<div class="f w"><span class="lab" id="uses-l">What's it for? Tap any that fit</span><div class="uses" role="group" aria-labelledby="uses-l"><label><input type="checkbox" value="Gooseneck" /><span>Gooseneck</span></label><label><input type="checkbox" value="Bumper pull" /><span>Bumper pull</span></label><label><input type="checkbox" value="Hay or farm" /><span>Hay or farm</span></label><label><input type="checkbox" value="Tools and equipment" /><span>Tools and equipment</span></label><label><input type="checkbox" value="Camper" /><span>Camper</span></label><label><input type="checkbox" value="Just a flat deck" /><span>Just a flat deck</span></label></div></div>
+</div>
+<details class="more"><summary>Add more (optional)</summary><div class="fg">
+<div class="f" data-f="place"><label for="qf-place">City or ZIP</label><input id="qf-place" name="place" type="text" maxlength="80" autocomplete="postal-code" /></div>
+<div class="f" data-f="bed"><label for="qf-bed">Pickup or cab and chassis?</label><select id="qf-bed" name="bed"><option>Not sure yet</option><option>Pickup</option><option>Cab and chassis</option></select></div>
+<div class="f w" data-f="email"><label for="qf-email">Email</label><input id="qf-email" name="email" type="email" maxlength="120" autocomplete="email" inputmode="email" aria-describedby="e-email" /><span class="err" id="e-email">Check the email, or leave it blank.</span></div>
+<div class="f w" data-f="notes"><label for="qf-notes">Anything else</label><textarea id="qf-notes" name="notes" maxlength="900" placeholder="What you pull, a ball you already have, when you need it"></textarea></div>
+</div></details>
+<div class="hp" aria-hidden="true"><label for="qf-extra">Leave this empty</label><input id="qf-extra" name="bf_extra" type="text" tabindex="-1" autocomplete="off" /></div>
+<p id="qf-err" role="alert" hidden></p>
+<div class="go"><button class="btn gold" id="qf-send" type="submit">Get my quote</button><p>We only use this to call you back about your bed.</p></div>
+</form>
+<div class="done" id="qf-done" tabindex="-1" hidden><h3 id="qf-done-h">Got it</h3><p id="qf-done-p">Someone from the shop will call you.</p><p>Need us sooner? Call <a href="tel:+18132951151" data-phone>(813) 295-1151</a>, Monday to Friday, 9 AM to 3 PM.</p></div>
+</div>
+</div></section>
+<section class="plain" id="contact"><div class="wrap">
+<h2>Call or come by</h2>
+<div class="cards">
+<div><b>Phone</b><a href="tel:+18132951151" data-phone>(813) 295-1151</a></div>
+<div><b>Shop</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Bigfoot+Truck+Beds+4320+State+Road+60+W+Mulberry+FL+33860" rel="noopener" target="_blank" aria-label="Directions to 4320 State Road 60 W, Mulberry, FL 33860 (opens Google Maps)">4320 State Road 60 W<br />Mulberry, FL 33860</a></div>
+<div><b>Hours</b><span>Monday to Friday<br />9 AM to 3 PM</span></div>
+<div><b>Facebook</b><a href="https://www.facebook.com/bigfoottruckbeds" rel="noopener" target="_blank">Bigfoot Truck Beds</a></div>
+</div></div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <img src="assets/img/logo.svg" alt="Bigfoot Truck Beds" width="293" height="45" />
-    <span>&copy; 2026 Bigfoot Truck Beds LLC. Mulberry, Florida. <a href="privacy.html" style="color:#a7a397">Privacy</a></span>
-  </div>
-</footer>
-
+<footer><div class="wrap">
+<img src="assets/img/logo.svg" alt="Bigfoot Truck Beds" width="293" height="45" loading="lazy" />
+<nav aria-label="More pages"><a href="build.html">See a bed on your truck</a><a href="tracker-truck-bed.html">Tracker Series</a><a href="legend-truck-bed.html">Legend Series</a><a href="gooseneck-truck-bed.html">Gooseneck beds</a><a href="cab-and-chassis-truck-bed.html">Cab and chassis beds</a><a href="truck-bed-sizes.html">What size fits</a><a href="privacy.html">Privacy</a></nav>
+<span>&copy; 2026 Bigfoot Truck Beds LLC. Mulberry, Florida.</span>
+</div></footer>
 <script src="assets/simple/config.js?v=64be99b6"></script>
-<script src="assets/simple/first-bed.js?v=0ccdc7b6"></script>
-<script src="assets/simple/page.js?v=c835525f"></script>
-<script src="assets/simple/offer.js?v=72fa655b"></script>
+<script src="assets/tb/page.js?v=4b10cb68"></script>
 </body>
 </html>
